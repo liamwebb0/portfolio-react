@@ -2,6 +2,7 @@ import { Analytics } from '@vercel/analytics/react';
 import { SpeedInsights } from '@vercel/speed-insights/react';
 import { SiteHeader } from '@/components/site-header';
 import { Experience } from '@/components/experience';
+import { Education } from '@/components/education';
 import { Projects } from '@/components/projects';
 import { About } from '@/components/about';
 import { Contact } from '@/components/contact';
@@ -12,6 +13,7 @@ export default function App() {
     <main className='mx-auto max-w-[620px] px-5 py-12 sm:px-6 sm:py-20'>
       <SiteHeader />
       <Experience />
+      <Education />
       <Projects />
       <About />
       <Contact />

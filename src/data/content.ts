@@ -23,6 +23,23 @@ export const experience: Project[] = [
   },
 ];
 
+export const education: Project[] = [
+  {
+    title: 'Polytech Nice-Sophia',
+    meta: '2025 - Present',
+    logo: '/polytechlogo.webp',
+    description:
+      "PEIP 2 – Parcours des Écoles d'Ingénieurs (integrated preparatory cycle for engineering schools).",
+  },
+  {
+    title: 'Lycée International de Valbonne (CIV)',
+    meta: '2022 - 2025',
+    logo: '/civlogo.jpeg',
+    description:
+      'Baccalauréat Français International, American section, with honours (mention bien). Specialities: Mathematics, Physics-Chemistry, and Digital & Computer Science (NSI). Expert mathematics option. German LV2, B1 level (DSD 1).',
+  },
+];
+
 export const projects: Project[] = [
   {
     title: 'Homelab',

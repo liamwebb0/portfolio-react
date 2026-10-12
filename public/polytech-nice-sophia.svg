@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 386 120" role="img" aria-label="Polytech Nice Sophia logo">
+  <rect width="386" height="120" fill="#ffffff"/>
+  <g fill="none" stroke="#00aeef">
+    <path d="M 87.9 36.6 A 38 38 0 1 0 87.9 83.4" stroke-width="17"/>
+  </g>
+  <rect x="56" y="51.5" width="36" height="17" fill="#00aeef"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#1e3a5e">
+    <text x="132" y="59" font-size="33" font-weight="800" letter-spacing="3.5">POLYTECH<tspan font-size="11" dy="-18">®</tspan></text>
+    <text x="133" y="90" font-size="23" font-weight="700" letter-spacing="2.6">NICE SOPHIA</text>
+  </g>
+</svg>
