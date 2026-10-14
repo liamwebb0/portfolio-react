@@ -4,6 +4,8 @@ export type Project = {
   href?: string;
   logo?: string;
   description: string;
+  reportLabel?: string;
+  reportHref?: string;
 };
 
 export const experience: Project[] = [
@@ -13,6 +15,9 @@ export const experience: Project[] = [
     description:
       'Industrial automation and software development within the EcoStruxure Automation Expert environment. Developed automated tests for SAFE blocks to detect and handle errors in Soft dPAC devices.',
     logo: '/schneiderlogo.svg',
+    reportLabel: 'My internship report (in french)',
+    reportHref:
+      'https://docs.google.com/document/d/1WK270EF2qrh4CdRvoQQ6p-O2DAq_e8OInxPtvG9u0uY/edit?usp=sharing',
   },
   {
     title: 'NXP Semiconductors',

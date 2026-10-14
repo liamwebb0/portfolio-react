@@ -79,6 +79,18 @@ export function Experience() {
               <p className='max-w-[480px] text-[15px] leading-7 text-muted-foreground'>
                 {project.description}
               </p>
+              {project.reportHref && (
+                <a
+                  href={project.reportHref}
+                  target='_blank'
+                  rel='noopener noreferrer'
+                  onClick={(e) => e.stopPropagation()}
+                  className='mt-2 inline-flex items-center gap-1 text-sm font-medium text-primary underline-offset-4 hover:underline'
+                >
+                  {project.reportLabel ?? 'View report'}
+                  <ArrowUpRight className='h-3.5 w-3.5' />
+                </a>
+              )}
             </AccordionContent>
           </AccordionItem>
         ))}
