@@ -3,6 +3,7 @@ export type Project = {
   meta: string;
   href?: string;
   logo?: string;
+  logoTransparent?: boolean;
   description: string;
   reportLabel?: string;
   reportHref?: string;
@@ -49,7 +50,8 @@ export const certifications: Project[] = [
   {
     title: 'Fortinet NSE 1',
     meta: 'December 2026',
-    logo: '/fortinet-logo.svg',
+    logo: '/fortinetlogo.png',
+    logoTransparent: true,
     description:
       'Fortinet Network Security Expert (NSE) 1 certification covering the fundamentals of network security, common cybersecurity threats, and the Fortinet Security Fabric.',
   },

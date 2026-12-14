@@ -16,7 +16,9 @@ function EducationLogo({ project }: { project: Project }) {
         <img
           src={project.logo}
           alt={`${project.title} logo`}
-          className='h-full w-full rounded-sm bg-white object-contain'
+          className={`h-full w-full rounded-sm object-contain ${
+            project.logoTransparent ? '' : 'bg-white'
+          }`}
         />
       ) : (
         <GraduationCap className='h-5 w-5 text-muted-foreground' aria-hidden />
