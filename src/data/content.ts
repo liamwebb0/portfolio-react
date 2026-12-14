@@ -45,6 +45,16 @@ export const education: Project[] = [
   },
 ];
 
+export const certifications: Project[] = [
+  {
+    title: 'Fortinet NSE 1',
+    meta: 'December 2026',
+    logo: '/fortinet-logo.svg',
+    description:
+      'Fortinet Network Security Expert (NSE) 1 certification covering the fundamentals of network security, common cybersecurity threats, and the Fortinet Security Fabric.',
+  },
+];
+
 export const projects: Project[] = [
   {
     title: 'Homelab',

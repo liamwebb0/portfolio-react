@@ -3,6 +3,7 @@ import { SpeedInsights } from '@vercel/speed-insights/react';
 import { SiteHeader } from '@/components/site-header';
 import { Experience } from '@/components/experience';
 import { Education } from '@/components/education';
+import { Certifications } from '@/components/certifications';
 import { Projects } from '@/components/projects';
 import { About } from '@/components/about';
 import { Contact } from '@/components/contact';
@@ -14,6 +15,7 @@ export default function App() {
       <SiteHeader />
       <Experience />
       <Education />
+      <Certifications />
       <Projects />
       <About />
       <Contact />
