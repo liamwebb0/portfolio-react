@@ -62,7 +62,7 @@ Almost everything displayed on the site lives in [`src/data/content.ts`](src/dat
 - `socials` — GitHub, LinkedIn, etc.
 - `email` — contact address
 
-Each entry supports `title`, `meta`, `description`, an optional `logo`, an optional `href`, and optional `reportLabel` / `reportHref` for linked reports.
+Each entry supports `title`, `meta`, `description`, an optional `logo`, and an optional `href`.
 
 To add a project, append an object to the `projects` array:
 

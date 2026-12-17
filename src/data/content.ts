@@ -5,8 +5,6 @@ export type Project = {
   logo?: string;
   logoTransparent?: boolean;
   description: string;
-  reportLabel?: string;
-  reportHref?: string;
 };
 
 export const experience: Project[] = [
@@ -16,9 +14,6 @@ export const experience: Project[] = [
     description:
       'Industrial automation and software development within the EcoStruxure Automation Expert environment. Developed automated tests for SAFE blocks to detect and handle errors in Soft dPAC devices.',
     logo: '/schneiderlogo.svg',
-    reportLabel: 'My internship report (in french)',
-    reportHref:
-      'https://docs.google.com/document/d/1WK270EF2qrh4CdRvoQQ6p-O2DAq_e8OInxPtvG9u0uY/edit?usp=sharing',
   },
   {
     title: 'NXP Semiconductors',
@@ -54,6 +49,14 @@ export const certifications: Project[] = [
     logoTransparent: true,
     description:
       'Fortinet Network Security Expert (NSE) 1 certification covering the fundamentals of network security, common cybersecurity threats, and the Fortinet Security Fabric.',
+  },
+  {
+    title: 'Fortinet NSE 2',
+    meta: 'December 2026',
+    logo: '/fortinetlogo.png',
+    logoTransparent: true,
+    description:
+      'Fortinet Network Security Expert (NSE) 2 certification covering the evolution of cybersecurity, common security threats, and the Fortinet security solutions used to address them.',
   },
 ];
 
